@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "URL Blocker",
+  "version": "1.0.0",
+  "description": "Block URLs matching patterns in a stored blocklist",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "action": {
+    "default_popup": "ui/popup.html",
+    "default_title": "URL Blocker"
+  },
+  "icons": {
+    "16": "ui/icon-16.png",
+    "48": "ui/icon-48.png",
+    "128": "ui/icon-128.png"
+  }
+}
